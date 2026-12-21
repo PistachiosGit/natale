@@ -12,13 +12,13 @@ Sito statico per GitHub Pages: https://pistachiosgit.github.io/natale/
 Se usi un repository con un altro nome, l'indirizzo cambia e i QR vanno rigenerati.
 
 ## Percorso (QR → pagina)
-- Partenza (lettera): https://pistachiosgit.github.io/natale/via-k8m2q.html
-- il gufo: https://pistachiosgit.github.io/natale/gufo-x3p7v.html
-- il pinguino: https://pistachiosgit.github.io/natale/ping-r9t4w.html
-- l'orso: https://pistachiosgit.github.io/natale/orso-m5j8c.html
-- lo scoiattolo: https://pistachiosgit.github.io/natale/scoi-h2n6z.html
-- la renna: https://pistachiosgit.github.io/natale/renna-w7d3k.html
+- Partenza (lettera) → In camera!: https://pistachiosgit.github.io/natale/via-k8m2q.html
+- Il gufo → In bagno!: https://pistachiosgit.github.io/natale/gufo-x3p7v.html
+- Il pinguino → In cucina!: https://pistachiosgit.github.io/natale/ping-r9t4w.html
+- L'orso → Sulle scale!: https://pistachiosgit.github.io/natale/orso-m5j8c.html
+- Lo scoiattolo → In sala!: https://pistachiosgit.github.io/natale/scoi-h2n6z.html
+- La renna di Babbo Natale → Sotto l'albero!: https://pistachiosgit.github.io/natale/renna-w7d3k.html
 
 ## Modificare gli indizi
 Ogni pagina è un file HTML a sé: puoi cambiare testi ed emoji anche dopo aver stampato i QR,
-basta non rinominare i file. La frase letta ad alta voce è nella variabile `SAY` in fondo al file.
+basta non rinominare i file. Indovinello e aiutino sono nel testo della pagina; la frase letta ad alta voce è nella variabile `SAY` in fondo al file.

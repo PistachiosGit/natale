@@ -26,6 +26,13 @@ button{appearance:none;border:0;border-radius:999px;background:#c8102e;color:#ff
 button:active{transform:translateY(4px);box-shadow:0 2px 0 #7c0a1c}
 .final .big{font-size:140px}
 .gifts{font-size:72px;letter-spacing:6px}
+.riddle{font-size:21px;line-height:1.45;font-weight:600;color:#fff;font-style:italic}
+.q{font-size:44px;line-height:1}
+#hintbtn{background:transparent;border:2px solid #f4d78a;color:#f4d78a;box-shadow:none;font-size:18px;padding:10px 22px}
+#hint{display:none;flex-direction:column;align-items:center;gap:4px}
+#hint.on{display:flex}
+#hint .e{font-size:76px;line-height:1}
+.btns{display:flex;flex-direction:column;align-items:center;gap:14px}
 @keyframes bob{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-12px) rotate(3deg)}}
 .snow{position:fixed;inset:0;pointer-events:none;z-index:1;overflow:hidden}
 .snow i{position:absolute;top:-20px;color:#fff;opacity:.85;animation:fall linear infinite}
@@ -38,13 +45,16 @@ button:active{transform:translateY(4px);box-shadow:0 2px 0 #7c0a1c}
   <div class="big">🐿️</div>
   <h1>Lo scoiattolo!</h1>
   <div class="card">
-    <p>Ora cerca <b>la renna</b></p>
-    <div class="find"><span>🦌</span><span class="arrow">→</span><span>🛋️</span></div>
-    <div class="where">in sala</div>
+    <div class="q">❓</div>
+    <p class="riddle">C&#x27;è un divano bello morbido<br>con i cuscini e la copertina,<br>ci guardi i cartoni la mattina:<br>l&#x27;ultimo animale è lì vicino!</p>
+    <div id="hint"><div class="e">🛋️</div><div class="where">In sala!</div></div>
   </div>
-  <button id="play">🔔 Ascolta</button>
+  <div class="btns">
+    <button id="play">🔔 Ascolta</button>
+    <button id="hintbtn">💡 Aiutino</button>
+  </div>
 </main>
-<script>var SAY="Bravo! Hai trovato lo scoiattolo! Ora cerca la renna. È in sala!";
+<script>var SAY="Bravo! Hai trovato lo scoiattolo! Ascolta l'indovinello. C'è un divano bello morbido con i cuscini e la copertina, ci guardi i cartoni la mattina: l'ultimo animale è lì vicino!";
 (function(){
  var s=document.querySelector('.snow');
  for(var i=0;i<34;i++){var f=document.createElement('i');f.textContent=Math.random()<.5?'❄':'•';
@@ -58,6 +68,7 @@ button:active{transform:translateY(4px);box-shadow:0 2px 0 #7c0a1c}
  function speak(){try{var u=new SpeechSynthesisUtterance(SAY);u.lang='it-IT';u.rate=.92;u.pitch=1.1;
   var v=speechSynthesis.getVoices().filter(function(x){return /^it/i.test(x.lang)})[0];if(v)u.voice=v;
   speechSynthesis.cancel();speechSynthesis.speak(u);}catch(e){}}
+ var hb=document.getElementById('hintbtn');hb.addEventListener('click',function(){document.getElementById('hint').classList.add('on');hb.style.display='none';});
  document.getElementById('play').addEventListener('click',function(){var d=bells();setTimeout(speak,d*1000);});
 })();
 </script>
