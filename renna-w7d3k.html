@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Buon Natale!</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#fff;
+ background:radial-gradient(ellipse at top,#1d4b3a 0%,#0e2a22 55%,#081a15 100%);
+ min-height:100%;overflow-x:hidden;text-align:center;-webkit-tap-highlight-color:transparent}
+main{position:relative;z-index:2;max-width:480px;margin:0 auto;padding:28px 20px 40px;
+ min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px}
+.tag{font-size:15px;letter-spacing:.12em;text-transform:uppercase;color:#f4d78a;font-weight:700}
+h1{font-size:30px;line-height:1.15;font-weight:800}
+.big{font-size:120px;line-height:1;animation:bob 2.4s ease-in-out infinite;filter:drop-shadow(0 8px 18px rgba(0,0,0,.35))}
+.card{width:100%;background:rgba(255,255,255,.08);border:2px solid rgba(244,215,138,.35);
+ border-radius:24px;padding:20px 16px;display:flex;flex-direction:column;align-items:center;gap:10px}
+.card p{font-size:19px;line-height:1.35;color:#f1efe6}
+.find{display:flex;align-items:center;justify-content:center;gap:14px;font-size:84px;line-height:1}
+.find .arrow{font-size:40px;color:#f4d78a}
+.where{font-size:30px;font-weight:800;color:#ffd166}
+.intro{font-size:19px;line-height:1.4;color:#f1efe6}
+button{appearance:none;border:0;border-radius:999px;background:#c8102e;color:#fff;font-size:22px;font-weight:800;
+ padding:16px 30px;box-shadow:0 6px 0 #7c0a1c;cursor:pointer;font-family:inherit}
+button:active{transform:translateY(4px);box-shadow:0 2px 0 #7c0a1c}
+.final .big{font-size:140px}
+.gifts{font-size:72px;letter-spacing:6px}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-12px) rotate(3deg)}}
+.snow{position:fixed;inset:0;pointer-events:none;z-index:1;overflow:hidden}
+.snow i{position:absolute;top:-20px;color:#fff;opacity:.85;animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.big,.snow i{animation:none}}
+</style></head>
+<body class="final"><div class="snow" aria-hidden="true"></div>
+<main>
+  <div class="tag">Evviva! Hai trovato</div>
+  <div class="big">🦌</div>
+  <h1>La renna di Babbo Natale!</h1>
+  <div class="card">
+    <p>Ce l'hai fatta! I regali ti aspettano…</p>
+    <div class="find"><span>🎄</span></div>
+    <div class="where">sotto l'albero!</div>
+    <div class="gifts">🎁🎁🎁</div>
+  </div>
+  <button id="play">🔔 Ascolta</button>
+</main>
+<script>var SAY="Evviva! Hai trovato la renna di Babbo Natale! Ce l'hai fatta! I regali ti aspettano sotto l'albero. Buon Natale!";
+(function(){
+ var s=document.querySelector('.snow');
+ for(var i=0;i<34;i++){var f=document.createElement('i');f.textContent=Math.random()<.5?'❄':'•';
+  f.style.left=Math.random()*100+'vw';f.style.fontSize=(8+Math.random()*16)+'px';
+  f.style.animationDuration=(6+Math.random()*8)+'s';f.style.animationDelay=(-Math.random()*12)+'s';s.appendChild(f);}
+ function bells(){try{var C=window.AudioContext||window.webkitAudioContext;var a=new C();
+  var notes=[659,659,659,0,659,659,659,0,659,784,523,587,659];var t=a.currentTime+.05;
+  notes.forEach(function(n){if(n){var o=a.createOscillator(),g=a.createGain();o.type='triangle';o.frequency.value=n;
+   g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.25,t+.02);g.gain.exponentialRampToValueAtTime(.0001,t+.28);
+   o.connect(g);g.connect(a.destination);o.start(t);o.stop(t+.3);}t+=.19;});return t-a.currentTime;}catch(e){return 0}}
+ function speak(){try{var u=new SpeechSynthesisUtterance(SAY);u.lang='it-IT';u.rate=.92;u.pitch=1.1;
+  var v=speechSynthesis.getVoices().filter(function(x){return /^it/i.test(x.lang)})[0];if(v)u.voice=v;
+  speechSynthesis.cancel();speechSynthesis.speak(u);}catch(e){}}
+ document.getElementById('play').addEventListener('click',function(){var d=bells();setTimeout(speak,d*1000);});
+})();
+</script>
+</body></html>
