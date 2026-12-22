@@ -77,12 +77,9 @@ button:active{transform:translateY(4px);box-shadow:0 2px 0 #7c0a1c}
   <div class="card">
     
     <div class="morse"><div class="mg"><div class="mc">⭐🎄</div></div><div class="mg"><div class="mc">⭐⭐⭐</div></div><div class="mg"><div class="mc">🎄⭐🎄⭐</div></div><div class="mg"><div class="mc">⭐⭐</div></div><div class="mg"><div class="mc">⭐⭐🎄</div></div><div class="mg"><div class="mc">🎄🎄⭐</div></div><div class="mg"><div class="mc">⭐🎄</div></div><div class="mg"><div class="mc">🎄🎄</div></div><div class="mg"><div class="mc">⭐🎄</div></div><div class="mg"><div class="mc">🎄⭐</div></div><div class="mg"><div class="mc">🎄🎄🎄</div></div></div><details class="legend"><summary>📖 Alfabeto segreto</summary><div class="lgrid"><div class="lg"><b>A</b><span>⭐🎄</span></div><div class="lg"><b>B</b><span>🎄⭐⭐⭐</span></div><div class="lg"><b>C</b><span>🎄⭐🎄⭐</span></div><div class="lg"><b>D</b><span>🎄⭐⭐</span></div><div class="lg"><b>E</b><span>⭐</span></div><div class="lg"><b>F</b><span>⭐⭐🎄⭐</span></div><div class="lg"><b>G</b><span>🎄🎄⭐</span></div><div class="lg"><b>H</b><span>⭐⭐⭐⭐</span></div><div class="lg"><b>I</b><span>⭐⭐</span></div><div class="lg"><b>J</b><span>⭐🎄🎄🎄</span></div><div class="lg"><b>K</b><span>🎄⭐🎄</span></div><div class="lg"><b>L</b><span>⭐🎄⭐⭐</span></div><div class="lg"><b>M</b><span>🎄🎄</span></div><div class="lg"><b>N</b><span>🎄⭐</span></div><div class="lg"><b>O</b><span>🎄🎄🎄</span></div><div class="lg"><b>P</b><span>⭐🎄🎄⭐</span></div><div class="lg"><b>Q</b><span>🎄🎄⭐🎄</span></div><div class="lg"><b>R</b><span>⭐🎄⭐</span></div><div class="lg"><b>S</b><span>⭐⭐⭐</span></div><div class="lg"><b>T</b><span>🎄</span></div><div class="lg"><b>U</b><span>⭐⭐🎄</span></div><div class="lg"><b>V</b><span>⭐⭐⭐🎄</span></div><div class="lg"><b>W</b><span>⭐🎄🎄</span></div><div class="lg"><b>X</b><span>🎄⭐⭐🎄</span></div><div class="lg"><b>Y</b><span>🎄⭐🎄🎄</span></div><div class="lg"><b>Z</b><span>🎄🎄⭐⭐</span></div></div></details>
-    
+
   </div>
-  <div class="btns">
-    <button id="play">🔔 Ascolta</button>
-    
-  </div>
+
 </main>
 <script>var SAY="Uh uh! Grazie, mi hai salvato! Avevo tanto freddo, tutto solo. Ma i miei amici sono ancora nascosti…";
 (function(){
@@ -99,7 +96,7 @@ button:active{transform:translateY(4px);box-shadow:0 2px 0 #7c0a1c}
   var v=speechSynthesis.getVoices().filter(function(x){return /^it/i.test(x.lang)})[0];if(v)u.voice=v;
   speechSynthesis.cancel();speechSynthesis.speak(u);}catch(e){}}
  var hb=document.getElementById('hintbtn');if(hb)hb.addEventListener('click',function(){document.getElementById('hint').classList.add('on');hb.style.display='none';});
- document.getElementById('play').addEventListener('click',function(){var d=bells();setTimeout(speak,d*1000);});
+ var pb=document.getElementById('play');if(pb)pb.addEventListener('click',function(){var d=bells();setTimeout(speak,d*1000);});
 })();
 </script>
 </body></html>

@@ -77,12 +77,9 @@ button:active{transform:translateY(4px);box-shadow:0 2px 0 #7c0a1c}
   <div class="card">
     
     <p class="riddle">Ci sono pentole e cucchiai,<br>e il frigo col latte che bevi assai.<br>Qui si prepara la pappa:<br>corri, è la prossima tappa!</p>
-    <div id="hint"><div class="e">🍳</div><div class="where">In cucina!</div></div>
+
   </div>
-  <div class="btns">
-    <button id="play">🔔 Ascolta</button>
-    <button id="hintbtn">💡 Aiutino</button>
-  </div>
+
 </main>
 <script>var SAY="Che bello, mi hai trovato! A me il freddo piace, ma da solo ero triste. Aiuta anche gli altri! Indovinello: Ci sono pentole e cucchiai, e il frigo col latte che bevi assai. Qui si prepara la pappa: corri, è la prossima tappa!";
 (function(){
@@ -99,7 +96,7 @@ button:active{transform:translateY(4px);box-shadow:0 2px 0 #7c0a1c}
   var v=speechSynthesis.getVoices().filter(function(x){return /^it/i.test(x.lang)})[0];if(v)u.voice=v;
   speechSynthesis.cancel();speechSynthesis.speak(u);}catch(e){}}
  var hb=document.getElementById('hintbtn');if(hb)hb.addEventListener('click',function(){document.getElementById('hint').classList.add('on');hb.style.display='none';});
- document.getElementById('play').addEventListener('click',function(){var d=bells();setTimeout(speak,d*1000);});
+ var pb=document.getElementById('play');if(pb)pb.addEventListener('click',function(){var d=bells();setTimeout(speak,d*1000);});
 })();
 </script>
 </body></html>

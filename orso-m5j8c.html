@@ -77,12 +77,9 @@ button:active{transform:translateY(4px);box-shadow:0 2px 0 #7c0a1c}
   <div class="card">
     
     <div class="riddle poem"><span class="verse">Ascolta il vento che soffia lassù,</span><span class="verse">Ecco la neve che scende sempre più.</span><span class="verse">Babbo Natale prepara la slitta,</span><span class="verse">Il paese dorme, la notte è zitta…</span><span class="verse">Nel cielo brilla la stella cometa.</span></div>
-    
+
   </div>
-  <div class="btns">
-    <button id="play">🔔 Ascolta</button>
-    
-  </div>
+
 </main>
 <script>var SAY="Grazie! Mi ero nascosto per la paura del vento, ma adesso sto meglio. Andiamo a cercare gli altri! Ascolta il vento che soffia lassù, ecco la neve che scende sempre più. Babbo Natale prepara la slitta, il paese dorme, la notte è zitta… nel cielo brilla la stella cometa.";
 (function(){
@@ -99,7 +96,7 @@ button:active{transform:translateY(4px);box-shadow:0 2px 0 #7c0a1c}
   var v=speechSynthesis.getVoices().filter(function(x){return /^it/i.test(x.lang)})[0];if(v)u.voice=v;
   speechSynthesis.cancel();speechSynthesis.speak(u);}catch(e){}}
  var hb=document.getElementById('hintbtn');if(hb)hb.addEventListener('click',function(){document.getElementById('hint').classList.add('on');hb.style.display='none';});
- document.getElementById('play').addEventListener('click',function(){var d=bells();setTimeout(speak,d*1000);});
+ var pb=document.getElementById('play');if(pb)pb.addEventListener('click',function(){var d=bells();setTimeout(speak,d*1000);});
 })();
 </script>
 </body></html>
