@@ -29,6 +29,8 @@ button:active{transform:translateY(4px);box-shadow:0 2px 0 #7c0a1c}
 .story{font-size:19px;line-height:1.45;color:#f1efe6;background:rgba(255,255,255,.95);color:#22303c;border-radius:20px;padding:14px 16px;position:relative;width:100%}
 .story:before{content:"";position:absolute;top:-12px;left:50%;margin-left:-12px;border:12px solid transparent;border-top:0;border-bottom-color:rgba(255,255,255,.95)}
 .stars{font-size:26px;letter-spacing:4px}
+.who{font-size:16px;font-weight:800;letter-spacing:.04em;padding:6px 14px;border-radius:999px;background:#1f7a4d;color:#fff}
+.who.adult{background:#c8102e}
 .riddle{font-size:21px;line-height:1.45;font-weight:600;color:#fff;font-style:italic}
 .q{font-size:44px;line-height:1}
 #hintbtn{background:transparent;border:2px solid #f4d78a;color:#f4d78a;box-shadow:none;font-size:18px;padding:10px 22px}
@@ -50,8 +52,8 @@ button:active{transform:translateY(4px);box-shadow:0 2px 0 #7c0a1c}
   <h1>Hai salvato l&#x27;orso!</h1>
   <p class="story">Grazie! Mi ero nascosto per la paura del vento, ma adesso sto meglio. Andiamo a cercare gli altri!</p>
   <div class="card">
-    <div class="q">❓</div>
-    <p class="riddle">Un gradino, due gradini,<br>su e giù con i piedini,<br>uno alla volta, piano piano,<br>si salgono tenendo la mano!</p>
+    <div class="who adult">🧑 Indovinello per il grande</div>
+    <p class="riddle">Vado su e vado giù, ma resto sempre ferma,<br>ho tanti gradini ma nemmeno un diploma,<br>chi ha fretta mi fa due alla volta,<br>chi è stanco sbuffa a ogni piano.</p>
     <div id="hint"><div class="e">🪜</div><div class="where">Sulle scale!</div></div>
   </div>
   <div class="btns">
@@ -59,7 +61,7 @@ button:active{transform:translateY(4px);box-shadow:0 2px 0 #7c0a1c}
     <button id="hintbtn">💡 Aiutino</button>
   </div>
 </main>
-<script>var SAY="Grazie! Mi ero nascosto per la paura del vento, ma adesso sto meglio. Andiamo a cercare gli altri! Indovinello: Un gradino, due gradini, su e giù con i piedini, uno alla volta, piano piano, si salgono tenendo la mano!";
+<script>var SAY="Grazie! Mi ero nascosto per la paura del vento, ma adesso sto meglio. Andiamo a cercare gli altri! Indovinello per il grande: Vado su e vado giù, ma resto sempre ferma, ho tanti gradini ma nemmeno un diploma, chi ha fretta mi fa due alla volta, chi è stanco sbuffa a ogni piano.";
 (function(){
  var s=document.querySelector('.snow');
  for(var i=0;i<34;i++){var f=document.createElement('i');f.textContent=Math.random()<.5?'❄':'•';

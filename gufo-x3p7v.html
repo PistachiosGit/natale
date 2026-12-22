@@ -29,6 +29,8 @@ button:active{transform:translateY(4px);box-shadow:0 2px 0 #7c0a1c}
 .story{font-size:19px;line-height:1.45;color:#f1efe6;background:rgba(255,255,255,.95);color:#22303c;border-radius:20px;padding:14px 16px;position:relative;width:100%}
 .story:before{content:"";position:absolute;top:-12px;left:50%;margin-left:-12px;border:12px solid transparent;border-top:0;border-bottom-color:rgba(255,255,255,.95)}
 .stars{font-size:26px;letter-spacing:4px}
+.who{font-size:16px;font-weight:800;letter-spacing:.04em;padding:6px 14px;border-radius:999px;background:#1f7a4d;color:#fff}
+.who.adult{background:#c8102e}
 .riddle{font-size:21px;line-height:1.45;font-weight:600;color:#fff;font-style:italic}
 .q{font-size:44px;line-height:1}
 #hintbtn{background:transparent;border:2px solid #f4d78a;color:#f4d78a;box-shadow:none;font-size:18px;padding:10px 22px}
@@ -50,8 +52,8 @@ button:active{transform:translateY(4px);box-shadow:0 2px 0 #7c0a1c}
   <h1>Hai salvato il gufo!</h1>
   <p class="story">Uh uh! Grazie, mi hai salvato! Avevo tanto freddo, tutto solo. Ma i miei amici sono ancora nascosti…</p>
   <div class="card">
-    <div class="q">❓</div>
-    <p class="riddle">C&#x27;è l&#x27;acqua e c&#x27;è il sapone,<br>c&#x27;è lo spazzolino col dentifricione.<br>Ci lavi le mani e il pancino:<br>lì si nasconde un altro amichetto piccino!</p>
+    <div class="who adult">🧑 Indovinello per il grande</div>
+    <p class="riddle">Ci piove dentro, ma solo a comando,<br>lo specchio si appanna se l&#x27;acqua è bollente,<br>c&#x27;è chi ci canta senza pubblico in sala,<br>e c&#x27;è un trono… che non ha la corona.</p>
     <div id="hint"><div class="e">🛁</div><div class="where">In bagno!</div></div>
   </div>
   <div class="btns">
@@ -59,7 +61,7 @@ button:active{transform:translateY(4px);box-shadow:0 2px 0 #7c0a1c}
     <button id="hintbtn">💡 Aiutino</button>
   </div>
 </main>
-<script>var SAY="Uh uh! Grazie, mi hai salvato! Avevo tanto freddo, tutto solo. Ma i miei amici sono ancora nascosti… Indovinello: C'è l'acqua e c'è il sapone, c'è lo spazzolino col dentifricione. Ci lavi le mani e il pancino: lì si nasconde un altro amichetto piccino!";
+<script>var SAY="Uh uh! Grazie, mi hai salvato! Avevo tanto freddo, tutto solo. Ma i miei amici sono ancora nascosti… Indovinello per il grande: Ci piove dentro, ma solo a comando, lo specchio si appanna se l'acqua è bollente, c'è chi ci canta senza pubblico in sala, e c'è un trono… che non ha la corona.";
 (function(){
  var s=document.querySelector('.snow');
  for(var i=0;i<34;i++){var f=document.createElement('i');f.textContent=Math.random()<.5?'❄':'•';
