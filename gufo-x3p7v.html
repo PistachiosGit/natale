@@ -29,7 +29,7 @@ button:active{transform:translateY(4px);box-shadow:0 2px 0 #7c0a1c}
 .story{font-size:19px;line-height:1.45;color:#f1efe6;background:rgba(255,255,255,.95);color:#22303c;border-radius:20px;padding:14px 16px;position:relative;width:100%}
 .story:before{content:"";position:absolute;top:-12px;left:50%;margin-left:-12px;border:12px solid transparent;border-top:0;border-bottom-color:rgba(255,255,255,.95)}
 .stars{font-size:26px;letter-spacing:4px}
-.who{font-size:16px;font-weight:800;letter-spacing:.04em;padding:6px 14px;border-radius:999px;background:#1f7a4d;color:#fff}
+.who{font-size:15px;font-weight:800;letter-spacing:.04em;padding:6px 14px;border-radius:999px;background:#1f7a4d;color:#fff}
 .who.adult{background:#c8102e}
 .rebus{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px;margin-top:4px}
 .rt{background:#fff;color:#22303c;border-radius:16px;min-width:70px;padding:8px 8px 6px;display:flex;flex-direction:column;align-items:center}
@@ -41,6 +41,17 @@ button:active{transform:translateY(4px);box-shadow:0 2px 0 #7c0a1c}
 .diag i{display:inline-block;width:16px;height:4px;background:#f4d78a;border-radius:2px}
 .diag .gap{width:14px}
 .nums{font-size:14px;color:#f4d78a}
+.morse{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:4px}
+.mg{background:#fff;border-radius:12px;padding:6px 6px 8px;display:flex;flex-direction:column;align-items:center;gap:6px;min-width:44px}
+.mc{font-size:20px;line-height:1;white-space:nowrap}
+.slot{width:24px;height:3px;background:#22303c;border-radius:2px}
+.legend{width:100%;margin-top:8px;text-align:left}
+.legend summary{cursor:pointer;font-size:18px;font-weight:800;color:#f4d78a;text-align:center;list-style:none;padding:8px;border:2px solid #f4d78a;border-radius:999px}
+.legend summary::-webkit-details-marker{display:none}
+.lgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:6px;margin-top:10px}
+.lg{background:rgba(255,255,255,.95);color:#22303c;border-radius:10px;padding:6px 10px;display:flex;align-items:center;gap:10px}
+.lg b{font-size:20px;width:20px}
+.lg span{font-size:17px;white-space:nowrap}
 .riddle{font-size:21px;line-height:1.45;font-weight:600;color:#fff;font-style:italic}
 .q{font-size:44px;line-height:1}
 #hintbtn{background:transparent;border:2px solid #f4d78a;color:#f4d78a;box-shadow:none;font-size:18px;padding:10px 22px}
@@ -62,8 +73,8 @@ button:active{transform:translateY(4px);box-shadow:0 2px 0 #7c0a1c}
   <h1>Hai salvato il gufo!</h1>
   <p class="story">Uh uh! Grazie, mi hai salvato! Avevo tanto freddo, tutto solo. Ma i miei amici sono ancora nascosti…</p>
   <div class="card">
-    <div class="who adult">🧑 Rebus per il grande</div>
-    <p class="riddle" style="font-style:normal">Risolvi il rebus: è una cosa che si fa in una stanza…</p><div class="rebus"><div class="rt"><div class="re">🌋</div></div><span class="plus">+</span><div class="rt"><div class="re">🐻🐻</div><div class="minus">− O</div></div><span class="plus">+</span><div class="rt letter">I</div><span class="plus">+</span><div class="rt"><div class="re">🔱🔱</div><div class="minus">− TRI</div></div></div><div class="diag"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><span class="gap"></span><i></i><span class="gap"></span><i></i><i></i><i></i><i></i><i></i></div><div class="nums">(7, 1, 5)</div>
+    <div class="who adult">🧑 Codice segreto per il grande</div>
+    <p class="riddle" style="font-style:normal">Un messaggio segreto in codice! Decifralo: è un oggetto che si trova in una stanza…</p><div class="morse"><div class="mg"><div class="mc">⭐🎄</div><div class="slot"></div></div><div class="mg"><div class="mc">⭐⭐⭐</div><div class="slot"></div></div><div class="mg"><div class="mc">🎄⭐🎄⭐</div><div class="slot"></div></div><div class="mg"><div class="mc">⭐⭐</div><div class="slot"></div></div><div class="mg"><div class="mc">⭐⭐🎄</div><div class="slot"></div></div><div class="mg"><div class="mc">🎄🎄⭐</div><div class="slot"></div></div><div class="mg"><div class="mc">⭐🎄</div><div class="slot"></div></div><div class="mg"><div class="mc">🎄🎄</div><div class="slot"></div></div><div class="mg"><div class="mc">⭐🎄</div><div class="slot"></div></div><div class="mg"><div class="mc">🎄⭐</div><div class="slot"></div></div><div class="mg"><div class="mc">🎄🎄🎄</div><div class="slot"></div></div></div><div class="nums">(11 lettere)</div><details class="legend"><summary>📖 Alfabeto segreto</summary><div class="lgrid"><div class="lg"><b>A</b><span>⭐🎄</span></div><div class="lg"><b>B</b><span>🎄⭐⭐⭐</span></div><div class="lg"><b>C</b><span>🎄⭐🎄⭐</span></div><div class="lg"><b>D</b><span>🎄⭐⭐</span></div><div class="lg"><b>E</b><span>⭐</span></div><div class="lg"><b>F</b><span>⭐⭐🎄⭐</span></div><div class="lg"><b>G</b><span>🎄🎄⭐</span></div><div class="lg"><b>H</b><span>⭐⭐⭐⭐</span></div><div class="lg"><b>I</b><span>⭐⭐</span></div><div class="lg"><b>J</b><span>⭐🎄🎄🎄</span></div><div class="lg"><b>K</b><span>🎄⭐🎄</span></div><div class="lg"><b>L</b><span>⭐🎄⭐⭐</span></div><div class="lg"><b>M</b><span>🎄🎄</span></div><div class="lg"><b>N</b><span>🎄⭐</span></div><div class="lg"><b>O</b><span>🎄🎄🎄</span></div><div class="lg"><b>P</b><span>⭐🎄🎄⭐</span></div><div class="lg"><b>Q</b><span>🎄🎄⭐🎄</span></div><div class="lg"><b>R</b><span>⭐🎄⭐</span></div><div class="lg"><b>S</b><span>⭐⭐⭐</span></div><div class="lg"><b>T</b><span>🎄</span></div><div class="lg"><b>U</b><span>⭐⭐🎄</span></div><div class="lg"><b>V</b><span>⭐⭐⭐🎄</span></div><div class="lg"><b>W</b><span>⭐🎄🎄</span></div><div class="lg"><b>X</b><span>🎄⭐⭐🎄</span></div><div class="lg"><b>Y</b><span>🎄⭐🎄🎄</span></div><div class="lg"><b>Z</b><span>🎄🎄⭐⭐</span></div></div></details>
     <div id="hint"><div class="e">🛁</div><div class="where">In bagno!</div></div>
   </div>
   <div class="btns">
@@ -71,7 +82,7 @@ button:active{transform:translateY(4px);box-shadow:0 2px 0 #7c0a1c}
     <button id="hintbtn">💡 Aiutino</button>
   </div>
 </main>
-<script>var SAY="Uh uh! Grazie, mi hai salvato! Avevo tanto freddo, tutto solo. Ma i miei amici sono ancora nascosti… Rebus per il grande! Guardate bene lo schermo: la soluzione è un'azione che si fa in una stanza.";
+<script>var SAY="Uh uh! Grazie, mi hai salvato! Avevo tanto freddo, tutto solo. Ma i miei amici sono ancora nascosti… Messaggio segreto per il grande! Guardate bene lo schermo e usate l'alfabeto segreto per decifrarlo. È un oggetto che si trova in una stanza.";
 (function(){
  var s=document.querySelector('.snow');
  for(var i=0;i<34;i++){var f=document.createElement('i');f.textContent=Math.random()<.5?'❄':'•';
