@@ -31,6 +31,16 @@ button:active{transform:translateY(4px);box-shadow:0 2px 0 #7c0a1c}
 .stars{font-size:26px;letter-spacing:4px}
 .who{font-size:16px;font-weight:800;letter-spacing:.04em;padding:6px 14px;border-radius:999px;background:#1f7a4d;color:#fff}
 .who.adult{background:#c8102e}
+.rebus{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px;margin-top:4px}
+.rt{background:#fff;color:#22303c;border-radius:16px;min-width:70px;padding:8px 8px 6px;display:flex;flex-direction:column;align-items:center}
+.rt .re{font-size:40px;line-height:1.1}
+.rt .minus{font-size:16px;font-weight:800;color:#c8102e}
+.rt.letter{font-size:40px;font-weight:900;min-height:70px;justify-content:center}
+.plus{font-size:28px;font-weight:800;color:#f4d78a}
+.diag{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;margin-top:6px}
+.diag i{display:inline-block;width:16px;height:4px;background:#f4d78a;border-radius:2px}
+.diag .gap{width:14px}
+.nums{font-size:14px;color:#f4d78a}
 .riddle{font-size:21px;line-height:1.45;font-weight:600;color:#fff;font-style:italic}
 .q{font-size:44px;line-height:1}
 #hintbtn{background:transparent;border:2px solid #f4d78a;color:#f4d78a;box-shadow:none;font-size:18px;padding:10px 22px}
@@ -52,8 +62,8 @@ button:active{transform:translateY(4px);box-shadow:0 2px 0 #7c0a1c}
   <h1>Hai salvato il gufo!</h1>
   <p class="story">Uh uh! Grazie, mi hai salvato! Avevo tanto freddo, tutto solo. Ma i miei amici sono ancora nascosti…</p>
   <div class="card">
-    <div class="who adult">🧑 Indovinello per il grande</div>
-    <p class="riddle">Ci piove dentro, ma solo a comando,<br>lo specchio si appanna se l&#x27;acqua è bollente,<br>c&#x27;è chi ci canta senza pubblico in sala,<br>e c&#x27;è un trono… che non ha la corona.</p>
+    <div class="who adult">🧑 Rebus per il grande</div>
+    <p class="riddle" style="font-style:normal">Risolvi il rebus: è una cosa che si fa in una stanza…</p><div class="rebus"><div class="rt"><div class="re">🌋</div></div><span class="plus">+</span><div class="rt"><div class="re">🐻🐻</div><div class="minus">− O</div></div><span class="plus">+</span><div class="rt letter">I</div><span class="plus">+</span><div class="rt"><div class="re">🔱🔱</div><div class="minus">− TRI</div></div></div><div class="diag"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><span class="gap"></span><i></i><span class="gap"></span><i></i><i></i><i></i><i></i><i></i></div><div class="nums">(7, 1, 5)</div>
     <div id="hint"><div class="e">🛁</div><div class="where">In bagno!</div></div>
   </div>
   <div class="btns">
@@ -61,7 +71,7 @@ button:active{transform:translateY(4px);box-shadow:0 2px 0 #7c0a1c}
     <button id="hintbtn">💡 Aiutino</button>
   </div>
 </main>
-<script>var SAY="Uh uh! Grazie, mi hai salvato! Avevo tanto freddo, tutto solo. Ma i miei amici sono ancora nascosti… Indovinello per il grande: Ci piove dentro, ma solo a comando, lo specchio si appanna se l'acqua è bollente, c'è chi ci canta senza pubblico in sala, e c'è un trono… che non ha la corona.";
+<script>var SAY="Uh uh! Grazie, mi hai salvato! Avevo tanto freddo, tutto solo. Ma i miei amici sono ancora nascosti… Rebus per il grande! Guardate bene lo schermo: la soluzione è un'azione che si fa in una stanza.";
 (function(){
  var s=document.querySelector('.snow');
  for(var i=0;i<34;i++){var f=document.createElement('i');f.textContent=Math.random()<.5?'❄':'•';
