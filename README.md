@@ -17,7 +17,7 @@ Se usi un repository con un altro nome, l'indirizzo cambia e i QR vanno rigenera
 - Il pinguino → In cucina!: https://pistachiosgit.github.io/natale/ping-r9t4w.html
 - L'orso → Sulle scale!: https://pistachiosgit.github.io/natale/orso-m5j8c.html
 - Lo scoiattolo → In sala!: https://pistachiosgit.github.io/natale/scoi-h2n6z.html
-- La renna di Babbo Natale → Sotto l'albero!: https://pistachiosgit.github.io/natale/renna-w7d3k.html
+- La renna → Sotto l'albero!: https://pistachiosgit.github.io/natale/renna-w7d3k.html
 
 ## Modificare gli indizi
 Ogni pagina è un file HTML a sé: puoi cambiare testi ed emoji anche dopo aver stampato i QR,

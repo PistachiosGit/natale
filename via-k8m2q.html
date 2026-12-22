@@ -5,7 +5,7 @@
 <title>Buon Natale!</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-html,body{height:100%}
+html{background:#081a15}html,body{min-height:100%}
 body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#fff;
  background:radial-gradient(ellipse at top,#1d4b3a 0%,#0e2a22 55%,#081a15 100%);
  min-height:100%;overflow-x:hidden;text-align:center;-webkit-tap-highlight-color:transparent}
@@ -26,6 +26,9 @@ button{appearance:none;border:0;border-radius:999px;background:#c8102e;color:#ff
 button:active{transform:translateY(4px);box-shadow:0 2px 0 #7c0a1c}
 .final .big{font-size:140px}
 .gifts{font-size:72px;letter-spacing:6px}
+.story{font-size:19px;line-height:1.45;color:#f1efe6;background:rgba(255,255,255,.95);color:#22303c;border-radius:20px;padding:14px 16px;position:relative;width:100%}
+.story:before{content:"";position:absolute;top:-12px;left:50%;margin-left:-12px;border:12px solid transparent;border-top:0;border-bottom-color:rgba(255,255,255,.95)}
+.stars{font-size:26px;letter-spacing:4px}
 .riddle{font-size:21px;line-height:1.45;font-weight:600;color:#fff;font-style:italic}
 .q{font-size:44px;line-height:1}
 #hintbtn{background:transparent;border:2px solid #f4d78a;color:#f4d78a;box-shadow:none;font-size:18px;padding:10px 22px}
@@ -44,7 +47,7 @@ button:active{transform:translateY(4px);box-shadow:0 2px 0 #7c0a1c}
   <div class="tag">Caccia al tesoro di Natale</div>
   <div class="big">🎅</div>
   <h1>Una lettera da Babbo Natale</h1>
-  <p class="intro">Ciao! I miei animali si sono nascosti in casa. Ognuno ha un indovinello per te. Risolvilo e troverai il prossimo!</p>
+  <p class="story">Aiuto! Stanotte il Vento Gelato ha soffiato così forte che i miei animali sono caduti dalla slitta e si sono nascosti in casa tua. Hanno freddo e un po&#x27; di paura. Senza di loro la slitta non può partire! Mi aiuti a salvarli? Ognuno ti darà un indovinello per trovare il prossimo.</p>
   <div class="card">
     <div class="q">❓</div>
     <p class="riddle">Ha un cuscino tutto bianco<br>e una coperta per quando sei stanco.<br>Ci fai la nanna ogni sera:<br>dov&#x27;è il primo animale? Cerca lì!</p>
@@ -55,7 +58,7 @@ button:active{transform:translateY(4px);box-shadow:0 2px 0 #7c0a1c}
     <button id="hintbtn">💡 Aiutino</button>
   </div>
 </main>
-<script>var SAY="Ciao! I miei animali si sono nascosti in casa. Ognuno ha un indovinello per te. Risolvilo e troverai il prossimo! Ha un cuscino tutto bianco e una coperta per quando sei stanco. Ci fai la nanna ogni sera: dov'è il primo animale? Cerca lì!";
+<script>var SAY="Una lettera da Babbo Natale. Aiuto! Stanotte il Vento Gelato ha soffiato così forte che i miei animali sono caduti dalla slitta e si sono nascosti in casa tua. Hanno freddo e un po' di paura. Senza di loro la slitta non può partire! Mi aiuti a salvarli? Ognuno ti darà un indovinello per trovare il prossimo. Indovinello: Ha un cuscino tutto bianco e una coperta per quando sei stanco. Ci fai la nanna ogni sera: dov'è il primo animale? Cerca lì!";
 (function(){
  var s=document.querySelector('.snow');
  for(var i=0;i<34;i++){var f=document.createElement('i');f.textContent=Math.random()<.5?'❄':'•';

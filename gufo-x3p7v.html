@@ -5,7 +5,7 @@
 <title>Buon Natale!</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-html,body{height:100%}
+html{background:#081a15}html,body{min-height:100%}
 body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#fff;
  background:radial-gradient(ellipse at top,#1d4b3a 0%,#0e2a22 55%,#081a15 100%);
  min-height:100%;overflow-x:hidden;text-align:center;-webkit-tap-highlight-color:transparent}
@@ -26,6 +26,9 @@ button{appearance:none;border:0;border-radius:999px;background:#c8102e;color:#ff
 button:active{transform:translateY(4px);box-shadow:0 2px 0 #7c0a1c}
 .final .big{font-size:140px}
 .gifts{font-size:72px;letter-spacing:6px}
+.story{font-size:19px;line-height:1.45;color:#f1efe6;background:rgba(255,255,255,.95);color:#22303c;border-radius:20px;padding:14px 16px;position:relative;width:100%}
+.story:before{content:"";position:absolute;top:-12px;left:50%;margin-left:-12px;border:12px solid transparent;border-top:0;border-bottom-color:rgba(255,255,255,.95)}
+.stars{font-size:26px;letter-spacing:4px}
 .riddle{font-size:21px;line-height:1.45;font-weight:600;color:#fff;font-style:italic}
 .q{font-size:44px;line-height:1}
 #hintbtn{background:transparent;border:2px solid #f4d78a;color:#f4d78a;box-shadow:none;font-size:18px;padding:10px 22px}
@@ -41,9 +44,11 @@ button:active{transform:translateY(4px);box-shadow:0 2px 0 #7c0a1c}
 </style></head>
 <body class="step"><div class="snow" aria-hidden="true"></div>
 <main>
-  <div class="tag">Bravo! Hai trovato</div>
+  <div class="tag">Animali salvati: 1 di 5</div>
+  <div class="stars">🦉❔❔❔❔</div>
   <div class="big">🦉</div>
-  <h1>Il gufo!</h1>
+  <h1>Hai salvato il gufo!</h1>
+  <p class="story">Uh uh! Grazie, mi hai salvato! Avevo tanto freddo, tutto solo. Ma i miei amici sono ancora nascosti…</p>
   <div class="card">
     <div class="q">❓</div>
     <p class="riddle">C&#x27;è l&#x27;acqua e c&#x27;è il sapone,<br>c&#x27;è lo spazzolino col dentifricione.<br>Ci lavi le mani e il pancino:<br>lì si nasconde un altro amichetto piccino!</p>
@@ -54,7 +59,7 @@ button:active{transform:translateY(4px);box-shadow:0 2px 0 #7c0a1c}
     <button id="hintbtn">💡 Aiutino</button>
   </div>
 </main>
-<script>var SAY="Bravo! Hai trovato il gufo! Ascolta l'indovinello. C'è l'acqua e c'è il sapone, c'è lo spazzolino col dentifricione. Ci lavi le mani e il pancino: lì si nasconde un altro amichetto piccino!";
+<script>var SAY="Uh uh! Grazie, mi hai salvato! Avevo tanto freddo, tutto solo. Ma i miei amici sono ancora nascosti… Indovinello: C'è l'acqua e c'è il sapone, c'è lo spazzolino col dentifricione. Ci lavi le mani e il pancino: lì si nasconde un altro amichetto piccino!";
 (function(){
  var s=document.querySelector('.snow');
  for(var i=0;i<34;i++){var f=document.createElement('i');f.textContent=Math.random()<.5?'❄':'•';
