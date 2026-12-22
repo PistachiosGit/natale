@@ -75,16 +75,16 @@ button:active{transform:translateY(4px);box-shadow:0 2px 0 #7c0a1c}
   <h1>Hai salvato l&#x27;orso!</h1>
   <p class="story">Grazie! Mi ero nascosto per la paura del vento, ma adesso sto meglio. Andiamo a cercare gli altri!</p>
   <div class="card">
-    <div class="who adult">🧑 Poesia segreta per il grande</div>
-    <p class="riddle" style="font-style:normal">In questa poesia è nascosta una stanza…</p><div class="riddle poem"><span class="verse">Ascolta il vento che soffia lassù,</span><span class="verse">Ecco la neve che scende sempre più.</span><span class="verse">Babbo Natale prepara la slitta,</span><span class="verse">Il paese dorme, la notte è zitta…</span><span class="verse">Nel cielo brilla la stella cometa.</span></div><div class="diag"><i></i><i></i><i></i><i></i><i></i></div><div class="nums">(5 lettere)</div>
-    <div id="hint"><div class="e">🪜</div><div class="where">Sulle scale!</div></div>
+    <div class="who adult">🧑 Poesia per il grande</div>
+    <div class="riddle poem"><span class="verse">Ascolta il vento che soffia lassù,</span><span class="verse">Ecco la neve che scende sempre più.</span><span class="verse">Babbo Natale prepara la slitta,</span><span class="verse">Il paese dorme, la notte è zitta…</span><span class="verse">Nel cielo brilla la stella cometa.</span></div>
+    
   </div>
   <div class="btns">
     <button id="play">🔔 Ascolta</button>
-    <button id="hintbtn">💡 Aiutino</button>
+    
   </div>
 </main>
-<script>var SAY="Grazie! Mi ero nascosto per la paura del vento, ma adesso sto meglio. Andiamo a cercare gli altri! Poesia segreta per il grande! In questa poesia è nascosta una stanza. Ascolta il vento che soffia lassù, ecco la neve che scende sempre più. Babbo Natale prepara la slitta, il paese dorme, la notte è zitta… nel cielo brilla la stella cometa.";
+<script>var SAY="Grazie! Mi ero nascosto per la paura del vento, ma adesso sto meglio. Andiamo a cercare gli altri! Poesia per il grande. Ascolta il vento che soffia lassù, ecco la neve che scende sempre più. Babbo Natale prepara la slitta, il paese dorme, la notte è zitta… nel cielo brilla la stella cometa.";
 (function(){
  var s=document.querySelector('.snow');
  for(var i=0;i<34;i++){var f=document.createElement('i');f.textContent=Math.random()<.5?'❄':'•';
@@ -98,7 +98,7 @@ button:active{transform:translateY(4px);box-shadow:0 2px 0 #7c0a1c}
  function speak(){try{var u=new SpeechSynthesisUtterance(SAY);u.lang='it-IT';u.rate=.92;u.pitch=1.1;
   var v=speechSynthesis.getVoices().filter(function(x){return /^it/i.test(x.lang)})[0];if(v)u.voice=v;
   speechSynthesis.cancel();speechSynthesis.speak(u);}catch(e){}}
- var hb=document.getElementById('hintbtn');hb.addEventListener('click',function(){document.getElementById('hint').classList.add('on');hb.style.display='none';});
+ var hb=document.getElementById('hintbtn');if(hb)hb.addEventListener('click',function(){document.getElementById('hint').classList.add('on');hb.style.display='none';});
  document.getElementById('play').addEventListener('click',function(){var d=bells();setTimeout(speak,d*1000);});
 })();
 </script>

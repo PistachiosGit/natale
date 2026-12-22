@@ -98,7 +98,7 @@ button:active{transform:translateY(4px);box-shadow:0 2px 0 #7c0a1c}
  function speak(){try{var u=new SpeechSynthesisUtterance(SAY);u.lang='it-IT';u.rate=.92;u.pitch=1.1;
   var v=speechSynthesis.getVoices().filter(function(x){return /^it/i.test(x.lang)})[0];if(v)u.voice=v;
   speechSynthesis.cancel();speechSynthesis.speak(u);}catch(e){}}
- var hb=document.getElementById('hintbtn');hb.addEventListener('click',function(){document.getElementById('hint').classList.add('on');hb.style.display='none';});
+ var hb=document.getElementById('hintbtn');if(hb)hb.addEventListener('click',function(){document.getElementById('hint').classList.add('on');hb.style.display='none';});
  document.getElementById('play').addEventListener('click',function(){var d=bells();setTimeout(speak,d*1000);});
 })();
 </script>
